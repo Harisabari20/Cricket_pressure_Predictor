@@ -1,0 +1,56 @@
+{
+  "best_model_name": "Gradient Boosting",
+  "numeric_features": [
+    "runs_scored",
+    "balls_faced",
+    "strike_rate",
+    "wickets_fallen",
+    "overs_remaining",
+    "required_run_rate",
+    "current_run_rate",
+    "crowd_pressure",
+    "opposition_strength",
+    "rr_differential",
+    "wickets_in_hand",
+    "rrr_wickets_ratio",
+    "completion_ratio",
+    "balls_remaining",
+    "runs_per_wicket",
+    "chase_difficulty",
+    "is_death_overs",
+    "is_powerplay",
+    "is_away",
+    "is_chasing",
+    "pressure_proxy"
+  ],
+  "categorical_features": [
+    "format",
+    "match_stage",
+    "venue_type"
+  ],
+  "label_order": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "results_summary": {
+    "Logistic Regression": {
+      "cv_mean": 0.86,
+      "cv_std": 0.0132,
+      "test_acc": 0.864,
+      "f1": 0.8646
+    },
+    "Random Forest": {
+      "cv_mean": 0.8953,
+      "cv_std": 0.0219,
+      "test_acc": 0.913,
+      "f1": 0.9132
+    },
+    "Gradient Boosting": {
+      "cv_mean": 0.932,
+      "cv_std": 0.0056,
+      "test_acc": 0.931,
+      "f1": 0.9312
+    }
+  }
+}
